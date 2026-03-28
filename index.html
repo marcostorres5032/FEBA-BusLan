@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FEBA: Derecho Laboral Digital e IA en Jalisco</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #F8FAFC; color: #334155; }
+        
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 350px;
+            max-height: 400px;
+            background-color: white;
+            border-radius: 0.5rem;
+            padding: 1rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+        @media (max-width: 768px) {
+            .chart-container { height: 300px; }
+        }
+
+        .tab-btn.active { border-bottom: 2px solid #0EA5E9; color: #0EA5E9; font-weight: 600; }
+        .glass-panel { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(10px); }
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-panel border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-2xl mr-2">⚖️</span>
+                    <span class="font-bold text-xl text-slate-800">FEBA</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#resumen" class="text-slate-600 hover:text-sky-600 transition-colors">Contexto Jalisco</a>
+                    <a href="#mercado" class="text-slate-600 hover:text-sky-600 transition-colors">Análisis de Mercado</a>
+                    <a href="#solucion" class="text-slate-600 hover:text-sky-600 transition-colors">Derecho Digital e IA</a>
+                    <a href="#indicadores" class="text-slate-600 hover:text-sky-600 transition-colors font-semibold">Dashboard de Impacto</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="pt-20 pb-12">
+        
+        <!-- Section 1: Resumen Ejecutivo y Problemática en Jalisco -->
+        <section id="resumen" class="max-w-5xl mx-auto px-4 py-12">
+            <div class="text-center mb-12">
+                <h1 class="text-4xl md:text-5xl font-bold text-slate-900 mb-4">Resolviendo la Brecha de Justicia Laboral en Jalisco</h1>
+                <p class="text-lg text-slate-600 max-w-3xl mx-auto">
+                    FEBA es una plataforma de <strong>Derecho Laboral Digital</strong> impulsada por Inteligencia Artificial, diseñada específicamente para combatir el rezago en los Centros de Conciliación y empoderar a los trabajadores del estado de Jalisco, México.
+                </p>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-sm p-8 border border-slate-100">
+                <h2 class="text-2xl font-semibold text-slate-800 mb-4">La Problemática Local</h2>
+                <p class="text-slate-600 mb-6 leading-relaxed">
+                    En Jalisco, el nuevo modelo de justicia laboral exige agotar la etapa de conciliación prejudicial. Sin embargo, los trabajadores del Área Metropolitana de Guadalajara (AMG) y municipios aledaños se enfrentan a desinformación, coyotaje, y barreras económicas para obtener asesoría temprana. Esto satura el sistema y provoca que muchos renuncien a sus derechos por desgaste de traslados y tiempos de espera.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+                    <div class="p-4 bg-slate-50 rounded-lg">
+                        <div class="text-3xl mb-2">⏳</div>
+                        <h3 class="font-semibold text-slate-700">Saturación del Sistema</h3>
+                        <p class="text-sm text-slate-500">Altos tiempos de espera en los Centros de Conciliación Laboral de Jalisco por desinformación previa.</p>
+                    </div>
+                    <div class="p-4 bg-slate-50 rounded-lg">
+                        <div class="text-3xl mb-2">💸</div>
+                        <h3 class="font-semibold text-slate-700">Coyotaje y Costos</h3>
+                        <p class="text-sm text-slate-500">Aprovechamiento de la vulnerabilidad del trabajador que no puede pagar un abogado privado.</p>
+                    </div>
+                    <div class="p-4 bg-slate-50 rounded-lg">
+                        <div class="text-3xl mb-2">🌍</div>
+                        <h3 class="font-semibold text-slate-700">Centralización</h3>
+                        <p class="text-sm text-slate-500">Desplazamientos obligados desde la periferia hacia las sedes de conciliación, generando huella de carbono.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Análisis de Mercado y Cómo FEBA Supera a la Competencia -->
+        <section id="mercado" class="bg-slate-100 py-16">
+            <div class="max-w-6xl mx-auto px-4">
+                <div class="mb-10">
+                    <h2 class="text-3xl font-bold text-slate-900 mb-2">Herramientas Existentes vs. El Enfoque FEBA</h2>
+                    <p class="text-slate-600">Revisión de soluciones globales. A diferencia de las opciones actuales, FEBA está hiper-localizada para la Ley Federal del Trabajo de México y las dinámicas judiciales de Jalisco.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                    <!-- Card 1 -->
+                    <div class="bg-white p-6 rounded-xl shadow-sm border-t-4 border-slate-300 opacity-80">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-bold text-slate-800">DoNotPay</h3>
+                            <span class="text-2xl">🇺🇸</span>
+                        </div>
+                        <p class="text-sm font-semibold text-slate-500 mb-2">IA Generalista</p>
+                        <p class="text-slate-600 text-sm mb-4">Automatiza procesos menores usando IA, pero carece de conocimiento jurídico mexicano.</p>
+                        <ul class="text-sm text-slate-500 space-y-1">
+                            <li>❌ Inútil para la Ley Federal del Trabajo.</li>
+                            <li>❌ No conecta con abogados reales locales.</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Card 2 -->
+                    <div class="bg-white p-6 rounded-xl shadow-sm border-t-4 border-slate-300 opacity-80">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-bold text-slate-800">Rocket Lawyer</h3>
+                            <span class="text-2xl">🌎</span>
+                        </div>
+                        <p class="text-sm font-semibold text-slate-500 mb-2">Formatos B2B</p>
+                        <p class="text-slate-600 text-sm mb-4">Excelente para crear contratos, pero enfocado en empresas y suscripciones costosas.</p>
+                        <ul class="text-sm text-slate-500 space-y-1">
+                            <li>❌ Barrera económica alta.</li>
+                            <li>❌ No acompaña al trabajador en un despido.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="bg-white p-6 rounded-xl shadow-sm border-t-4 border-slate-300 opacity-80">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-bold text-slate-800">LegalTechs LATAM</h3>
+                            <span class="text-2xl">🇲🇽</span>
+                        </div>
+                        <p class="text-sm font-semibold text-slate-500 mb-2">Software para Despachos</p>
+                        <p class="text-slate-600 text-sm mb-4">Facilitan la vida de la firma legal, no la del ciudadano de a pie.</p>
+                        <ul class="text-sm text-slate-500 space-y-1">
+                            <li>❌ Modelos B2B (Business to Business).</li>
+                            <li>❌ No resuelven la brecha de acceso a la justicia.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- FEBA Advantage -->
+                <div class="bg-gradient-to-r from-sky-600 to-indigo-700 rounded-xl p-8 text-white shadow-lg">
+                    <h3 class="text-2xl font-bold mb-3">La Ventaja Competitiva de FEBA</h3>
+                    <p class="text-sky-100 mb-4">
+                        FEBA no es solo un generador de documentos; es un ecosistema B2C (Business to Consumer) pensado en el trabajador de Jalisco. 
+                    </p>
+                    <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+                        <li class="flex items-center"><span class="bg-sky-500 p-1 rounded-full mr-3">✔️</span> Entrenada con criterios de tribunales colegiados locales.</li>
+                        <li class="flex items-center"><span class="bg-sky-500 p-1 rounded-full mr-3">✔️</span> Modelo "On-Demand": Asesoría gratuita por IA, cobro a éxito con abogados de la red.</li>
+                        <li class="flex items-center"><span class="bg-sky-500 p-1 rounded-full mr-3">✔️</span> Recolección de evidencia digital con valor probatorio en México.</li>
+                        <li class="flex items-center"><span class="bg-sky-500 p-1 rounded-full mr-3">✔️</span> Fomenta la conciliación y despresuriza las instituciones del Estado.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Derecho Laboral Digital e IA -->
+        <section id="solucion" class="max-w-5xl mx-auto px-4 py-16">
+            <h2 class="text-3xl font-bold text-slate-900 mb-4 text-center">Derecho Laboral Digital: La Solución con IA</h2>
+            <p class="text-center text-slate-600 mb-10 max-w-2xl mx-auto">La incorporación de la Inteligencia Artificial y la digitalización de procesos legales no solo acelera la justicia, sino que la hace accesible. Así funciona el modelo FEBA:</p>
+            
+            <div class="bg-white p-8 rounded-xl shadow-sm border border-slate-100 flex flex-col md:flex-row gap-8 items-center">
+                <div class="md:w-3/5 space-y-6">
+                    <div class="flex items-start">
+                        <div class="bg-indigo-100 text-indigo-600 rounded-full w-10 h-10 flex items-center justify-center font-bold mr-4 shrink-0 text-lg">🤖</div>
+                        <div>
+                            <h4 class="font-bold text-slate-800 text-lg">1. Triage Legal Automatizado (IA)</h4>
+                            <p class="text-sm text-slate-600 mt-1">El trabajador interactúa con un LLM (Modelo de Lenguaje Grande) entrenado con la LFT. La IA evalúa si es un despido injustificado, renuncia voluntaria o rescisión, calculando de inmediato un pre-finiquito o liquidación con la normativa vigente en México.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="bg-indigo-100 text-indigo-600 rounded-full w-10 h-10 flex items-center justify-center font-bold mr-4 shrink-0 text-lg">📱</div>
+                        <div>
+                            <h4 class="font-bold text-slate-800 text-lg">2. Gestión de Evidencia Digital</h4>
+                            <p class="text-sm text-slate-600 mt-1">El "Derecho Laboral Digital" se manifiesta al ayudar al usuario a estructurar pruebas electrónicas (capturas de WhatsApp, correos de empresa, geolocalización) empaquetándolas en un expediente digital cifrado, listo para presentarse en el Centro de Conciliación de Jalisco.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="bg-indigo-100 text-indigo-600 rounded-full w-10 h-10 flex items-center justify-center font-bold mr-4 shrink-0 text-lg">🧑‍⚖️</div>
+                        <div>
+                            <h4 class="font-bold text-slate-800 text-lg">3. Conexión y Conciliación Híbrida</h4>
+                            <p class="text-sm text-slate-600 mt-1">Si el caso lo amerita, FEBA conecta al usuario mediante videollamada con abogados certificados en Jalisco. Se fomenta la conciliación telemática, resolviendo conflictos sin llegar a las demandas tradicionales.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-2/5 bg-slate-800 p-6 rounded-xl text-center shadow-inner border border-slate-700 text-white">
+                    <h4 class="font-semibold text-sky-400 mb-4 uppercase tracking-wide text-sm">Cambio de Paradigma</h4>
+                    <p class="text-4xl mb-4">⚖️ ➡️ 💻</p>
+                    <p class="text-sm text-slate-300 leading-relaxed">Pasamos de un esquema reactivo y burocrático, a un <strong>Derecho Preventivo y Digital</strong>. FEBA educa al trabajador en tiempo real y estructura la defensa procesal en minutos, democratizando la información jurídica.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Interactive Dashboard (KBIs, Competencia, Ambiental) -->
+        <section id="indicadores" class="bg-slate-900 py-16 text-white">
+            <div class="max-w-6xl mx-auto px-4">
+                <div class="mb-10 text-center">
+                    <h2 class="text-3xl font-bold mb-2">Dashboard de Impacto FEBA (Jalisco)</h2>
+                    <p class="text-slate-400">Proyecciones basadas en adopción tecnológica. Explore las métricas KBI, ventaja sobre el mercado actual y el impacto ambiental.</p>
+                </div>
+
+                <!-- Tabs -->
+                <div class="flex justify-center space-x-2 md:space-x-8 mb-8 border-b border-slate-700 px-2 overflow-x-auto">
+                    <button class="tab-btn active pb-3 px-2 text-sm md:text-base whitespace-nowrap" data-target="kbi">Métricas KBI (Adopción)</button>
+                    <button class="tab-btn pb-3 px-2 text-slate-400 hover:text-slate-200 text-sm md:text-base whitespace-nowrap" data-target="comparativa">FEBA vs Mercado</button>
+                    <button class="tab-btn pb-3 px-2 text-slate-400 hover:text-slate-200 text-sm md:text-base whitespace-nowrap" data-target="ambiental">Impacto Ambiental (ESG)</button>
+                </div>
+
+                <!-- Dynamic Content Area -->
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+                    
+                    <!-- Text Context panel -->
+                    <div class="lg:col-span-1 bg-slate-800 p-6 rounded-xl border border-slate-700 h-full flex flex-col justify-center">
+                        <h3 id="panel-title" class="text-xl font-bold mb-4 text-sky-400">KBIs de Resolución</h3>
+                        <p id="panel-desc" class="text-slate-300 text-sm leading-relaxed mb-6">
+                            Los Key Behavioral Indicators (KBI) miden cómo la herramienta cambia el comportamiento. Al educar con IA antes de demandar, la tasa de acuerdos conciliatorios exitosos en Jalisco aumenta, evitando juicios largos de 2 a 4 años.
+                        </p>
+                        <div class="bg-slate-900 p-4 rounded-lg border border-slate-700">
+                            <span class="block text-xs text-slate-400 uppercase tracking-wider mb-1">Métrica Destacada</span>
+                            <span id="panel-kpi" class="text-2xl font-bold text-white">+60% Casos Conciliados</span>
+                        </div>
+                    </div>
+
+                    <!-- Chart Panel -->
+                    <div class="lg:col-span-2">
+                        <div class="chart-container">
+                            <canvas id="mainChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-slate-50 border-t border-slate-200 py-8 text-center">
+        <p class="text-slate-500 text-sm">© 2026 FEBA - Plataforma de Derecho Laboral Digital. Innovación Legal en Jalisco, México.</p>
+    </footer>
+
+    <!-- Interactive Logic -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            
+            // Data Store for different dashboard views
+            const viewData = {
+                kbi: {
+                    title: "KBIs Comprobables de Impacto",
+                    desc: "Key Behavioral Indicators (KBI). Al proveer información precisa mediante IA sobre cuánto le corresponde realmente al trabajador, se reducen las demandas infladas y se fomenta la resolución en la etapa prejudicial obligatoria (Conciliación).",
+                    kpi: "65% Resolución Temprana",
+                    chartConfig: {
+                        type: 'doughnut',
+                        data: {
+                            labels: ['Conciliación Exitosa (Sin Juicio)', 'Resuelto por IA (Solo Dudas)', 'Derivado a Demanda Judicial'],
+                            datasets: [{
+                                data: [45, 20, 35],
+                                backgroundColor: ['#10B981', '#0EA5E9', '#F43F5E'],
+                                borderWidth: 0,
+                                hoverOffset: 10
+                            }]
+                        },
+                        options: {
+                            responsive: true,
+                            maintainAspectRatio: false,
+                            plugins: {
+                                legend: { position: 'bottom', labels: { color: '#e2e8f0', padding: 20 } },
+                                tooltip: {
+                                    callbacks: {
+                                        label: function(context) {
+                                            return ` ${context.label}: ${context.raw}% de Casos`;
+                                        }
+                                    }
+                                }
+                            },
+                            cutout: '65%'
+                        }
+                    }
+                },
+                comparativa: {
+                    title: "FEBA vs. Herramientas Actuales",
+                    desc: "Comparativa directa evaluando factores clave para el trabajador de Jalisco. FEBA maximiza la accesibilidad y el conocimiento de la ley local, donde las herramientas extranjeras o B2B fallan.",
+                    kpi: "95% Accesibilidad Local",
+                    chartConfig: {
+                        type: 'bar',
+                        data: {
+                            labels: ['Accesibilidad (Costo)', 'Enfoque B2C (Trabajador)', 'Contexto Legal Jalisco', 'Integración IA Resolutiva'],
+                            datasets: [
+                                {
+                                    label: 'Promedio Mercado Actual',
+                                    data: [30, 20, 10, 40],
+                                    backgroundColor: '#64748B',
+                                    borderRadius: 4
+                                },
+                                {
+                                    label: 'Plataforma FEBA',
+                                    data: [90, 100, 95, 95],
+                                    backgroundColor: '#0EA5E9',
+                                    borderRadius: 4
+                                }
+                            ]
+                        },
+                        options: {
+                            responsive: true,
+                            maintainAspectRatio: false,
+                            interaction: { mode: 'index', intersect: false },
+                            plugins: {
+                                legend: { position: 'bottom', labels: { color: '#e2e8f0' } }
+                            },
+                            scales: {
+                                x: { ticks: { color: '#94a3b8' }, grid: { display: false } },
+                                y: { 
+                                    max: 100,
+                                    ticks: { color: '#94a3b8', callback: function(value){return value + '%'} }, 
+                                    grid: { color: '#334155' } 
+                                }
+                            }
+                        }
+                    }
+                },
+                ambiental: {
+                    title: "Impacto Ambiental en Jalisco (ESG)",
+                    desc: "Resolver dudas y estructurar evidencia digitalmente elimina traslados físicos innecesarios en el AMG (ej. desde Tlajomulco o Tonalá hacia las sedes de gobierno) y reduce a cero la generación inicial de expedientes en papel.",
+                    kpi: "Ahorro de 5kg CO2 por usuario",
+                    chartConfig: {
+                        type: 'bar',
+                        data: {
+                            labels: ['Viajes al Centro/Despacho', 'Papel Impreso (Hojas/Caso)'],
+                            datasets: [
+                                {
+                                    label: 'Proceso Tradicional',
+                                    data: [4, 150], // 4 trips avg, 150 sheets
+                                    backgroundColor: '#F59E0B',
+                                    borderRadius: 4
+                                },
+                                {
+                                    label: 'Proceso Digital FEBA',
+                                    data: [1, 5], // 1 necessary trip, 5 sheets avg
+                                    backgroundColor: '#10B981',
+                                    borderRadius: 4
+                                }
+                            ]
+                        },
+                        options: {
+                            responsive: true,
+                            maintainAspectRatio: false,
+                            plugins: {
+                                legend: { position: 'bottom', labels: { color: '#e2e8f0' } }
+                            },
+                            scales: {
+                                x: { ticks: { color: '#94a3b8' }, grid: { display: false } },
+                                y: { 
+                                    ticks: { color: '#94a3b8' }, 
+                                    grid: { color: '#334155' },
+                                    title: { display: true, text: 'Cantidad (Unidades)', color: '#94a3b8' }
+                                }
+                            }
+                        }
+                    }
+                }
+            };
+
+            // Initialize Chart
+            let currentChart = null;
+            const ctx = document.getElementById('mainChart').getContext('2d');
+
+            function renderView(viewKey) {
+                const data = viewData[viewKey];
+                
+                // Update Text Elements
+                document.getElementById('panel-title').innerText = data.title;
+                document.getElementById('panel-title').className = `text-xl font-bold mb-4 ${viewKey === 'kbi' ? 'text-sky-400' : viewKey === 'ambiental' ? 'text-emerald-400' : 'text-amber-400'}`;
+                document.getElementById('panel-desc').innerText = data.desc;
+                document.getElementById('panel-kpi').innerText = data.kpi;
+
+                // Update Chart
+                if (currentChart) {
+                    currentChart.destroy(); 
+                }
+                currentChart = new Chart(ctx, data.chartConfig);
+            }
+
+            // Setup Event Listeners for Tabs
+            const tabs = document.querySelectorAll('.tab-btn');
+            tabs.forEach(tab => {
+                tab.addEventListener('click', (e) => {
+                    // Remove active class from all
+                    tabs.forEach(t => {
+                        t.classList.remove('active', 'border-b', 'border-sky-500', 'text-sky-500');
+                        t.classList.add('text-slate-400');
+                        // Custom colors based on active tab
+                        if(t === e.target) {
+                            t.classList.remove('text-slate-400');
+                            t.classList.add('active');
+                            const target = t.dataset.target;
+                            if(target === 'kbi') t.style.borderBottomColor = '#0EA5E9';
+                            if(target === 'comparativa') t.style.borderBottomColor = '#F59E0B';
+                            if(target === 'ambiental') t.style.borderBottomColor = '#10B981';
+                        } else {
+                            t.style.borderBottomColor = 'transparent';
+                        }
+                    });
+                    
+                    // Render new view
+                    renderView(e.target.dataset.target);
+                });
+            });
+
+            // Set initial colors for the first tab
+            tabs[0].style.borderBottomColor = '#0EA5E9';
+            tabs[0].classList.add('text-sky-500');
+            tabs[0].classList.remove('text-slate-400');
+
+            // Initialize default view
+            renderView('kbi');
+        });
+    </script>
+</body>
+</html>
